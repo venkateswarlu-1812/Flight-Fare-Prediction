@@ -226,7 +226,7 @@ The developed model provides a useful foundation for flight fare estimation and 
 
 Individual Machine Learning Capstone Project
 
-**Project: Flight Price Prediction
+Project: Flight Price Prediction
 
 ## ⭐ Acknowledgements
 
